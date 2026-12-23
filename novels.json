@@ -1,9 +1,9 @@
 {
   "novels": [
     {
-      "id": "untitled",
-      "titleFile": "novels/untitled/title.txt",
-      "contents": "novels/untitled/"
+      "id": "iron-and-quiet-hunger",
+      "titleFile": "novels/iron-and-quiet-hunger/title.txt",
+      "contents": "novels/iron-and-quiet-hunger/"
     }
   ]
 }
