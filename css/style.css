@@ -1,0 +1,218 @@
+:root {
+  --bg: #f6f1e8;
+  --paper: #fffdf8;
+  --ink: #1f1a16;
+  --muted: #5e554c;
+  --line: #d9cfc0;
+  --link: #6b3a2a;
+  --link-hover: #3f2218;
+  --focus: #8a4b32;
+  --measure: 40rem;
+  --space: 1.25rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 112.5%;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--bg);
+  font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  line-height: 1.7;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.75rem;
+  top: -3rem;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0.4rem 0.7rem;
+  z-index: 10;
+}
+
+.skip-link:focus {
+  top: 0.75rem;
+}
+
+.site-header,
+main,
+.site-footer {
+  width: min(100% - 2rem, var(--measure));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.site-header {
+  padding: 1.5rem 0 0.5rem;
+}
+
+.site-kicker,
+.site-footer,
+.lede,
+.nav-disabled {
+  color: var(--muted);
+}
+
+.site-kicker {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.site-kicker a,
+.novel-title a,
+.chapter-list a,
+.chapter-nav a,
+.novel-list a,
+.site-footer a {
+  color: var(--link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+.site-kicker a:hover,
+.novel-title a:hover,
+.chapter-list a:hover,
+.chapter-nav a:hover,
+.novel-list a:hover,
+.site-footer a:hover {
+  color: var(--link-hover);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+h1,
+.novel-title {
+  margin: 0.35rem 0 0;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.novel-title {
+  font-size: 1.35rem;
+}
+
+main {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 1.25rem 1.1rem 1.5rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.lede {
+  margin-top: 0;
+}
+
+.novel-list,
+.chapter-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.novel-list li,
+.chapter-list li {
+  border-top: 1px solid var(--line);
+}
+
+.novel-list a,
+.chapter-list a {
+  display: block;
+  padding: 0.9rem 0.15rem;
+  text-decoration: none;
+  font-size: 1.15rem;
+}
+
+.chapter-header {
+  margin-bottom: 1rem;
+}
+
+.chapter-header h1 {
+  font-size: 1.45rem;
+}
+
+.chapter-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 0.95rem;
+}
+
+.chapter-nav a,
+.nav-disabled {
+  min-height: 2.5rem;
+  display: inline-flex;
+  align-items: center;
+}
+
+.prose {
+  padding: 1.25rem 0 0.5rem;
+}
+
+.prose p {
+  margin: 0 0 1.05rem;
+}
+
+.prose p:last-child {
+  margin-bottom: 0.75rem;
+}
+
+.site-footer {
+  padding: 0 0 2rem;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 40rem) {
+  html {
+    font-size: 106.25%;
+  }
+
+  .site-header,
+  main,
+  .site-footer {
+    width: min(100% - 1.25rem, var(--measure));
+  }
+
+  main {
+    padding: 1rem 0.9rem 1.25rem;
+  }
+
+  .chapter-nav {
+    justify-content: flex-start;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161310;
+    --paper: #1e1a16;
+    --ink: #f3ece3;
+    --muted: #b7aa9c;
+    --line: #3a322b;
+    --link: #e0b39a;
+    --link-hover: #f3d2c0;
+    --focus: #e0b39a;
+  }
+}

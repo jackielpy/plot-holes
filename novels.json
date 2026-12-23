@@ -1,0 +1,9 @@
+{
+  "novels": [
+    {
+      "id": "untitled",
+      "titleFile": "novels/untitled/title.txt",
+      "contents": "novels/untitled/"
+    }
+  ]
+}
